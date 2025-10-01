@@ -9,7 +9,7 @@
     <meta property="og:description" content="Curating Global Design for Korea.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://thekooh.com">
-    <meta property="og:image" content="Generated Image September 30, 2025 - 9_58AM.png">
+    <meta property="og:image" content="thekooh-hero.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,15 +20,19 @@
     <nav class="nav">
         <div class="nav-container">
             <div class="nav-logo">
-                <img src="thekooh-logo.jpg" alt="thekooh" class="logo-img">
+                <h1>thekooh</h1>
             </div>
-            <ul class="nav-menu">
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#about">About us</a></li>
-                <li><a href="#brands">Brands</a></li>
-                <li><a href="#partners">Partners</a></li>
-                <li><a href="#contact">Contact us</a></li>
-            </ul>
+            <div class="nav-menu-wrapper">
+                <ul class="nav-menu">
+                    <li><a href="#story">Our Journey</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" aria-label="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
@@ -43,88 +47,135 @@
         </div>
     </section>
 
-    <!-- About us Section -->
-    <section id="about" class="about">
+    <!-- Story Section (About + Brands + Partners) -->
+    <section id="story" class="story">
         <div class="container">
-            <h2>About us</h2>
+            <h2>Our Journey</h2>
             
-            <!-- Korean Version -->
-            <div class="about-content">
-                <p>2016년에 설립된 더쿠는 한국 시장에 해외 혁신 브랜드 제품을 소개하고 유통하는 데 주력하는 전문 기업입니다.<br><br>
-                저희는 특히 라이프스타일 분야에서 다양한 해외 유명 브랜드를 한국 소비자들에게 성공적으로 런칭하고 유통하며,<br>
-                5년 이상의 노하우를 쌓아왔습니다. 더쿠는 최신 트렌드를 선도하는 차별화된 상품과 우수한 품질을 제공함으로써<br>
-                고객에게 높은 가치를 선사하는 파트너로서, 앞으로도 끊임없이 발전해 나갈 것을 약속드립니다.</p>
+            <!-- About us -->
+            <div class="story-section">
+                <h3>About us</h3>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>2016년에 설립된 더쿠는 한국 시장에 해외 혁신 브랜드 제품을 소개하고 유통하는 데 주력하는 전문 기업입니다.<br><br>
+                        저희는 특히 라이프스타일 분야에서 다양한 해외 유명 브랜드를 한국 소비자들에게 성공적으로 런칭하고 유통하며,<br>
+                        5년 이상의 노하우를 쌓아왔습니다. 더쿠는 최신 트렌드를 선도하는 차별화된 상품과 우수한 품질을 제공함으로써<br>
+                        고객에게 높은 가치를 선사하는 파트너로서, 앞으로도 끊임없이 발전해 나갈 것을 약속드립니다.</p>
+                    </div>
+                    <div class="about-text">
+                        <p>theKooh is a specialized import and distribution company established in 2016, dedicated to introducing and delivering international brands to the Korean market.<br><br>
+                        We have built strong partnerships with various global brands to provide Korean consumers with innovative and high-quality products.<br><br>
+                        Currently, theKooh successfully launches and distributes renowned international brands in Korea, offering customers unique and differentiated product experiences.<br>
+                        We are committed to continuously leading new trends and serving as a trusted partner that delivers exceptional value to our customers.</p>
+                    </div>
+                </div>
             </div>
-            
-            <!-- English Version -->
-            <div class="about-content">
-                <p>theKooh is a specialized import and distribution company established in 2016, dedicated to introducing and delivering international brands to the Korean market.<br><br>
-                We have built strong partnerships with various global brands to provide Korean consumers with innovative and high-quality products.<br><br>
-                Currently, theKooh successfully launches and distributes renowned international brands in Korea, offering customers unique and differentiated product experiences.<br>
-                We are committed to continuously leading new trends and serving as a trusted partner that delivers exceptional value to our customers.</p>
-            </div>
-        </div>
-    </section>
 
-    <!-- Brands Section -->
-    <section id="brands" class="brands">
-        <div class="container">
-            <h2>Brands</h2>
-            <p>A curated roster of global design labels we represent.</p>
-            <div class="brands-list">
-                <span class="brand-name">Qualy</span>
-                <span class="brand-name">OMCC</span>
-                <span class="brand-name">Areaware</span>
-                <span class="brand-name">Bitten</span>
-                <span class="brand-name">Tamilab</span>
-                <span class="brand-name">El casco</span>
-                <span class="brand-name">CMC</span>
-                <span class="brand-name">Bohm</span>
-                <span class="brand-name">Goodnight Light</span>
-                <span class="brand-name">Nuuna</span>
-                <span class="brand-name">Propaganda</span>
-                <span class="brand-name">Cirplas</span>
-                <span class="brand-name">Brut Homeware</span>
-                <span class="brand-name">allrange</span>
+            <!-- Brands -->
+            <div class="story-section">
+                <h3>Brands</h3>
+                <p class="section-subtitle">A curated roster of global design labels we represent.</p>
+                <div class="brands-list">
+                    <div class="brand-item">
+                        <img src="TKbrandqualy.png" alt="Qualy" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandOMCC.png" alt="OMCC" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandareaware.png" alt="Areaware" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandbitten.png" alt="Bitten" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandtamilab.png" alt="Tamilab" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandelcasco.png" alt="El casco" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandbohm.png" alt="Bohm" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandgoodnightlights.png" alt="Goodnight Light" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandnuuna.png" alt="Nuuna" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandpropaganda.png" alt="Propaganda" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandBRUT.jpg" alt="Brut Homeware" class="brand-logo">
+                    </div>
+                    <div class="brand-item">
+                        <img src="TKbrandallrange.png" alt="allrange" class="brand-logo">
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Partners Section -->
-    <section id="partners" class="partners">
-        <div class="container">
-            <h2>Partners</h2>
-            <p>Trusted by leading retailers, institutions, and brands.</p>
-            <div class="partners-list">
-                <span class="partner-name">네이버</span>
-                <span class="partner-name">카카오</span>
-                <span class="partner-name">쿠팡</span>
-                <span class="partner-name">교보문고</span>
-                <span class="partner-name">무신사</span>
-                <span class="partner-name">영풍문고</span>
-                <span class="partner-name">카사미아</span>
-                <span class="partner-name">올리브영</span>
-                <span class="partner-name">한솔문화재단</span>
-                <span class="partner-name">현대카드</span>
-                <span class="partner-name">아모레퍼시픽</span>
-                <span class="partner-name">한화</span>
-                <span class="partner-name">이마트</span>
-                <span class="partner-name">오늘의집</span>
-                <span class="partner-name">LG U+</span>
-                <span class="partner-name">이화여대</span>
-                <span class="partner-name">SKT</span>
-                <span class="partner-name">홀라인</span>
-                <span class="partner-name">삼성</span>
-                <span class="partner-name">까사미아</span>
-                <span class="partner-name">W컨셉</span>
-                <span class="partner-name">Collection B</span>
-                <span class="partner-name">뮤지엄 산</span>
-                <span class="partner-name">보마켓</span>
-                <span class="partner-name">Stay H</span>
-                <span class="partner-name">Ananti</span>
-                <span class="partner-name">코오롱</span>
-                <span class="partner-name">현대백화점</span>
-                <span class="partner-name">롯데백화점</span>
+            <!-- Partners -->
+            <div class="story-section">
+                <h3>Partners</h3>
+                <p class="section-subtitle">Trusted by leading retailers, institutions, and brands.</p>
+                <div class="partners-list">
+                    <div class="partner-item">
+                        <img src="TKpnaver.png" alt="네이버" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpkakao.png" alt="카카오" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpcoupang.png" alt="쿠팡" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpkyobo.png" alt="교보문고" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpmusinsa.png" alt="무신사" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpcasamia.png" alt="카사미아" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpoliveyoung.png" alt="올리브영" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKphyundaicard.png" alt="현대카드" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpamore.png" alt="아모레퍼시픽" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKphanwha.png" alt="한화" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpemart.png" alt="이마트" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKptodayhome.png" alt="오늘의집" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpLGU.png" alt="LG U+" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpskt.png" alt="SKT" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpsamsung.png" alt="삼성" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKpkolon.png" alt="코오롱" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKphyundaiDSG.png" alt="현대백화점" class="partner-logo">
+                    </div>
+                    <div class="partner-item">
+                        <img src="TKplotteDS.png" alt="롯데백화점" class="partner-logo">
+                    </div>
+                </div>
+                <p class="partners-microcopy">…and many others we've worked with.</p>
             </div>
         </div>
     </section>
@@ -134,9 +185,19 @@
         <div class="container">
             <h2>Contact us</h2>
             <div class="contact-info">
-                <p><strong>주소:</strong> 경기도 고양시 덕양구 향동로 201, GL메트로시티 701호</p>
-                <p><strong>이메일:</strong> uno@thekooh.com</p>
-                <p><strong>연락처:</strong> 010-9985-1280</p>
+                <div class="contact-item">
+                    <h3>Address</h3>
+                    <p class="address-korean">경기도 고양시 덕양구 향동로 201, GL메트로시티 701호 (우: 10545)</p>
+                    <p class="address-english">GL Metro City #701, 201 Hyangdong-ro, Deogyang-gu, Goyang-si, Gyeonggi-do, 10545 Republic of Korea</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p><a href="mailto:uno@thekooh.com">uno@thekooh.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p>+82 10-9985-1280</p>
+                </div>
             </div>
         </div>
     </section>
@@ -147,5 +208,49 @@
             <p>&copy; thekooh. All rights reserved.</p>
         </div>
     </footer>
+
+    <script>
+        // Mobile menu toggle functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileToggle = document.querySelector('.mobile-menu-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            mobileToggle.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                mobileToggle.classList.toggle('active');
+            });
+
+            // Close mobile menu when clicking on a link
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    navMenu.classList.remove('active');
+                    mobileToggle.classList.remove('active');
+                });
+            });
+
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.nav-menu-wrapper')) {
+                    navMenu.classList.remove('active');
+                    mobileToggle.classList.remove('active');
+                }
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
 </body>
 </html>

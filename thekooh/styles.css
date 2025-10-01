@@ -44,17 +44,16 @@ body {
     height: 60px;
 }
 
-.nav-logo {
+.nav-logo h1 {
     font-size: 24px;
     font-weight: 600;
     color: #111;
+    letter-spacing: -0.01em;
 }
 
-.logo-img {
-    height: 32px;
-    width: auto;
-    object-fit: contain;
-    margin-top: 8px;
+.nav-menu-wrapper {
+    display: flex;
+    align-items: center;
 }
 
 .nav-menu {
@@ -67,11 +66,43 @@ body {
     text-decoration: none;
     color: #666;
     font-weight: 400;
+    font-size: 16px;
     transition: color 0.3s ease;
 }
 
 .nav-menu a:hover {
     color: #111;
+}
+
+/* Mobile Menu Toggle Button */
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    gap: 4px;
+}
+
+.mobile-menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background-color: #111;
+    transition: all 0.3s ease;
+    transform-origin: center;
+}
+
+.mobile-menu-toggle.active span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
 }
 
 /* Sections */
@@ -114,144 +145,160 @@ section {
     font-weight: 400;
 }
 
-/* About Section */
-.about {
+/* Story Section */
+.story {
     background-color: #fafafa;
 }
 
-.about h2 {
+.story h2 {
     font-size: 36px;
     font-weight: 300;
-    margin-bottom: 40px;
+    margin-bottom: 60px;
     color: #111;
     text-align: center;
     letter-spacing: -0.01em;
 }
 
-.about-content {
-    margin-bottom: 60px;
+.story-section {
+    margin-bottom: 80px;
 }
 
-.about-content:last-child {
+.story-section:last-child {
     margin-bottom: 0;
 }
 
-.about-content h3 {
-    font-size: 20px;
-    font-weight: 500;
-    margin-bottom: 20px;
+.story-section h3 {
+    font-size: 28px;
+    font-weight: 400;
+    margin-bottom: 30px;
     color: #111;
     text-align: center;
     letter-spacing: -0.01em;
 }
 
-.about-content p {
+.section-subtitle {
     font-size: 16px;
     color: #666;
-    line-height: 1.8;
     text-align: center;
-    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+/* About Content */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1000px;
     margin: 0 auto;
 }
 
-/* Brands Section */
-.brands {
-    background-color: #ffffff;
-}
-
-.brands h2 {
-    font-size: 36px;
-    font-weight: 300;
-    margin-bottom: 16px;
+.about-text h4 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
     color: #111;
-    text-align: center;
     letter-spacing: -0.01em;
 }
 
-.brands p {
+.about-text p {
     font-size: 16px;
     color: #666;
-    text-align: center;
-    margin-bottom: 60px;
+    line-height: 1.8;
 }
 
+/* Brands List */
 .brands-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 24px;
-    max-width: 900px;
+    gap: 30px;
+    max-width: 1000px;
     margin: 0 auto;
-    line-height: 2;
 }
 
-.brand-name {
-    background-color: #f8f8f8;
-    padding: 12px 24px;
-    border-radius: 24px;
-    font-size: 14px;
-    color: #666;
-    font-weight: 400;
+.brand-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
     transition: all 0.3s ease;
     border: 1px solid #e8e8e8;
-    display: inline-block;
+    min-width: 120px;
+    min-height: 80px;
 }
 
-.brand-name:hover {
-    background-color: #111;
-    color: #ffffff;
-    border-color: #111;
-    transform: translateY(-1px);
+.brand-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: #d0d0d0;
 }
 
-/* Partners Section */
-.partners {
-    background-color: #fafafa;
+.brand-logo {
+    max-width: 80px;
+    max-height: 60px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
 }
 
-.partners h2 {
-    font-size: 36px;
-    font-weight: 300;
-    margin-bottom: 16px;
-    color: #111;
-    text-align: center;
-    letter-spacing: -0.01em;
+.brand-item:hover .brand-logo {
+    filter: grayscale(0%);
 }
 
-.partners p {
-    font-size: 16px;
-    color: #666;
-    text-align: center;
-    margin-bottom: 60px;
-}
-
+/* Partners List */
 .partners-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 20px;
-    max-width: 1100px;
+    max-width: 1200px;
     margin: 0 auto;
-    line-height: 2;
 }
 
-.partner-name {
+.partner-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: #ffffff;
-    padding: 10px 20px;
-    border-radius: 20px;
-    font-size: 13px;
-    color: #666;
-    font-weight: 400;
+    padding: 15px;
+    border-radius: 12px;
     transition: all 0.3s ease;
-    border: 1px solid #e0e0e0;
-    display: inline-block;
+    border: 1px solid #e8e8e8;
+    min-width: 100px;
+    min-height: 70px;
 }
 
-.partner-name:hover {
-    background-color: #111;
-    color: #ffffff;
-    border-color: #111;
-    transform: translateY(-1px);
+.partner-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: #d0d0d0;
+}
+
+.partner-logo {
+    max-width: 70px;
+    max-height: 50px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.partner-item:hover .partner-logo {
+    filter: grayscale(0%);
+}
+
+.partners-microcopy {
+    font-size: 12px;
+    color: #999;
+    text-align: center;
+    margin-top: 24px;
+    font-style: italic;
+    letter-spacing: 0.02em;
 }
 
 /* Contact Section */
@@ -262,28 +309,64 @@ section {
 .contact h2 {
     font-size: 36px;
     font-weight: 300;
-    margin-bottom: 40px;
+    margin-bottom: 60px;
     color: #111;
     text-align: center;
     letter-spacing: -0.01em;
 }
 
 .contact-info {
-    text-align: center;
-    max-width: 400px;
+    max-width: 600px;
     margin: 0 auto;
 }
 
-.contact-info p {
-    font-size: 16px;
-    color: #666;
-    margin-bottom: 16px;
-    line-height: 1.6;
+.contact-item {
+    margin-bottom: 40px;
+    text-align: center;
 }
 
-.contact-info strong {
-    color: #111;
+.contact-item:last-child {
+    margin-bottom: 0;
+}
+
+.contact-item h3 {
+    font-size: 20px;
     font-weight: 500;
+    margin-bottom: 16px;
+    color: #111;
+    letter-spacing: -0.01em;
+}
+
+.contact-item p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.contact-item p:last-child {
+    margin-bottom: 0;
+}
+
+.contact-item a {
+    color: #111;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+    color: #666;
+}
+
+.address-korean {
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.address-english {
+    font-style: italic;
+    font-size: 15px;
+    color: #888;
 }
 
 /* Footer */
@@ -304,17 +387,51 @@ section {
         padding: 0 16px;
     }
     
-    .logo-img {
-        height: 28px;
-        margin-top: 6px;
+    .nav-logo h1 {
+        font-size: 20px;
+    }
+    
+    .mobile-menu-toggle {
+        display: flex;
     }
     
     .nav-menu {
-        gap: 24px;
+        position: fixed;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.98);
+        backdrop-filter: blur(10px);
+        flex-direction: column;
+        padding: 20px 0;
+        gap: 0;
+        transform: translateY(-100%);
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+    
+    .nav-menu.active {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+    
+    .nav-menu li:last-child {
+        border-bottom: none;
     }
     
     .nav-menu a {
-        font-size: 14px;
+        font-size: 18px;
+        font-weight: 500;
     }
     
     .hero-main-image {
@@ -329,19 +446,22 @@ section {
         font-size: 16px;
     }
     
-    .about h2,
-    .brands h2,
-    .partners h2,
+    .story h2,
     .contact h2 {
         font-size: 28px;
     }
     
-    .about-content {
-        margin-bottom: 40px;
+    .story-section h3 {
+        font-size: 24px;
     }
     
-    .about-content h3 {
-        font-size: 18px;
+    .story-section {
+        margin-bottom: 60px;
+    }
+    
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
     }
     
     .brands-list,
@@ -350,10 +470,17 @@ section {
         padding: 0 16px;
     }
     
-    .brand-name,
-    .partner-name {
-        padding: 10px 18px;
-        font-size: 13px;
+    .brand-item,
+    .partner-item {
+        min-width: 90px;
+        min-height: 65px;
+        padding: 12px;
+    }
+    
+    .brand-logo,
+    .partner-logo {
+        max-width: 65px;
+        max-height: 45px;
     }
     
     section {
@@ -363,16 +490,15 @@ section {
     .container {
         padding: 0 16px;
     }
+    
+    .contact-item {
+        margin-bottom: 30px;
+    }
 }
 
 @media (max-width: 480px) {
-    .logo-img {
-        height: 24px;
-        margin-top: 4px;
-    }
-    
-    .nav-menu {
-        gap: 16px;
+    .nav-logo h1 {
+        font-size: 18px;
     }
     
     .hero-main-image {
@@ -383,19 +509,29 @@ section {
         font-size: 28px;
     }
     
-    .about h2,
-    .brands h2,
-    .partners h2,
+    .story h2,
     .contact h2 {
         font-size: 24px;
     }
     
-    .about-content {
-        margin-bottom: 30px;
+    .story-section h3 {
+        font-size: 20px;
     }
     
-    .about-content h3 {
+    .story-section {
+        margin-bottom: 50px;
+    }
+    
+    .about-content {
+        gap: 30px;
+    }
+    
+    .about-text h4 {
         font-size: 16px;
+    }
+    
+    .about-text p {
+        font-size: 15px;
     }
     
     .brands-list,
@@ -404,9 +540,67 @@ section {
         padding: 0 12px;
     }
     
-    .brand-name,
-    .partner-name {
-        padding: 8px 16px;
-        font-size: 12px;
+    .brand-item,
+    .partner-item {
+        min-width: 75px;
+        min-height: 55px;
+        padding: 10px;
+    }
+    
+    .brand-logo,
+    .partner-logo {
+        max-width: 55px;
+        max-height: 35px;
+    }
+    
+    .contact-item h3 {
+        font-size: 18px;
+    }
+    
+    .contact-item p {
+        font-size: 15px;
+    }
+    
+    .address-english {
+        font-size: 14px;
+    }
+}
+
+/* Animation for smooth transitions */
+.story-section,
+.contact-item {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.story-section:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.story-section:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.story-section:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.contact-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.contact-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.contact-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }
